@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: quixbugs-experiment
+repository-code: https://github.com/ASSERT-KTH/quixbugs-experiment
+authors:
+- family-names: Ye
+  given-names: He
+- family-names: Martinez
+  given-names: Matias
+- family-names: Durieux
+  given-names: Thomas
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: A comprehensive study of automatic program repair on the QuixBugs benchmark
+  authors:
+  - family-names: Ye
+    given-names: He
+  - family-names: Martinez
+    given-names: Matias
+  - family-names: Durieux
+    given-names: Thomas
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2021
+  journal: Journal of Systems and Software
+  doi: 10.1016/j.jss.2020.110825
+  url: https://arxiv.org/abs/1805.03454
+  identifiers:
+  - type: other
+    value: arXiv:1805.03454
